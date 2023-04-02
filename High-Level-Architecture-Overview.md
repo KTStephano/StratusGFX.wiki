@@ -66,49 +66,47 @@ In order for a piece of code to integrate itself as application code, it impleme
 
 As an example, here is the full source of ExampleEnv00:
 
-{% highlight c++ %}
-#include "StratusEngine.h"
-#include "StratusLog.h"
+    #include "StratusEngine.h"
+    #include "StratusLog.h"
 
-// Create ExampleApp which implements the Application interface
-class ExampleApp : public stratus::Application {
-public:
-    virtual ~ExampleApp() = default;
+    // Create ExampleApp which implements the Application interface
+    class ExampleApp : public stratus::Application {
+    public:
+        virtual ~ExampleApp() = default;
 
-    const char * GetAppName() const override {
-        // ExampleApp00 will show up as the name of the window
-        return "ExampleApp00";
-    }
+        const char * GetAppName() const override {
+            // ExampleApp00 will show up as the name of the window
+            return "ExampleApp00";
+        }
 
-    // Core engine design: by the time this function is called,
-    // the application can safely use anything within the engine
-    // without wondering if it has been initialized or not
-    virtual bool Initialize() override {
-        return true; // success
-    }
+        // Core engine design: by the time this function is called,
+        // the application can safely use anything within the engine
+        // without wondering if it has been initialized or not
+        virtual bool Initialize() override {
+            return true; // success
+        }
 
-    virtual stratus::SystemStatus Update(const double deltaSeconds) override {
-        STRATUS_LOG 
-            << "Successfully entered ExampleApp::Update! Delta seconds = " 
-            << deltaSeconds 
-            << std::endl;
-        
-        // Tells the engine to end after this frame
-        return stratus::SystemStatus::SYSTEM_SHUTDOWN;
-    }
+        virtual stratus::SystemStatus Update(const double deltaSeconds) override {
+            STRATUS_LOG 
+                << "Successfully entered ExampleApp::Update! Delta seconds = " 
+                << deltaSeconds 
+                << std::endl;
+            
+            // Tells the engine to end after this frame
+            return stratus::SystemStatus::SYSTEM_SHUTDOWN;
+        }
 
-    // Core engine design: this needs to be called first during shutdown 
-    // so that any engine code the application calls won't crash
-    virtual void Shutdown() override {
-        STRATUS_LOG << "Successfully entered ExampleApp::ShutDown()" 
-                    << std::endl;
-    }
-};
+        // Core engine design: this needs to be called first during shutdown 
+        // so that any engine code the application calls won't crash
+        virtual void Shutdown() override {
+            STRATUS_LOG << "Successfully entered ExampleApp::ShutDown()" 
+                        << std::endl;
+        }
+    };
 
-// Sets up the main loop and starts the engine
-// with a focus on ExampleApp class
-STRATUS_ENTRY_POINT(ExampleApp)
-{% endhighlight %}
+    // Sets up the main loop and starts the engine
+    // with a focus on ExampleApp class
+    STRATUS_ENTRY_POINT(ExampleApp)
 
 Aside from `STRATUS_ENTRY_POINT`, there is also `STRATUS_INLINE_ENTRY_POINT(ApplicationClass, numArgs, argList)` which takes numArgs and argList from the command line. The use case for this is if you already have your own main function which does other stuff, you can use INLINE_ENTRY which does not create its own main function. The integration tests under Tests/ make use of this.
 
