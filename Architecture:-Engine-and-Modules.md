@@ -1,5 +1,11 @@
 <img width="1117" alt="Screenshot 2023-04-01 at 11 10 45 PM" src="https://user-images.githubusercontent.com/8399235/229332705-7379499d-8c31-4af6-abb1-4c40d111fd91.png">
 
+# Overview
+
+The system is structured as an engine class surrounded by a series of system modules. Each module manages other data and classes that the engine does not know about. For example, the engine starts the RendererFrontend but has no knowledge of the RendererBackend which the frontend manages.
+
+The Application serves as the single point of contact between the engine and application space.
+
 # Application
 
 [StratusApplication.h](https://github.com/KTStephano/StratusGFX/blob/master/Source/Engine/StratusApplication.h)
