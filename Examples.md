@@ -47,3 +47,22 @@ Each example is effectively its own project which implements the Application int
 STRATUS_ENTRY_POINT defines the ExampleApp class as the main application and creates the main function which has a call to start the engine.
 
 The source for the above example can be found under [Examples/ExampleEnv00/ExampleApp.cpp](https://github.com/KTStephano/StratusGFX/blob/master/Examples/ExampleEnv00/ExampleApp.cpp).
+
+# Getting the Demo Data
+
+By default the source code does not include the data for the demo scenes. The examples should all still run without crashing, but you will either see a blank screen or a screen with very basic shapes and colors (no textures).
+
+The demo data is packaged separately and can be found here: [https://drive.google.com/file/d/1zuxILmOs9fX-w37EB65yOtOZA8em6nnP/view?usp=sharing](https://drive.google.com/file/d/1zuxILmOs9fX-w37EB65yOtOZA8em6nnP/view?usp=sharing)
+
+Here are the credits for each scene since I did not create the 3D assets myself:
+
+Sponza: https://www.intel.com/content/www/us/en/developer/topic-technology/graphics-research/samples.html
+
+Bistro: https://developer.nvidia.com/orca/amazon-lumberyard-bistro
+
+San Miguel: https://casual-effects.com/data/
+
+Bathroom: https://sketchfab.com/3d-models/the-bathroom-free-d5e5035dda434b8d9beaa7271f1c85fc
+(for the version in this bundle I made a few changes to the model that were not present in the original)
+
+Interrogation Room: https://sketchfab.com/3d-models/interogation-room-6e9151ec29494469a74081ddc054d569
