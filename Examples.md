@@ -45,3 +45,5 @@ Each example is effectively its own project which implements the Application int
     STRATUS_ENTRY_POINT(ExampleApp)
 
 STRATUS_ENTRY_POINT defines the ExampleApp class as the main application and creates the main function which has a call to start the engine.
+
+The source for the above example can be found under [Examples/ExampleEnv00/ExampleApp.cpp](https://github.com/KTStephano/StratusGFX/blob/master/Examples/ExampleEnv00/ExampleApp.cpp).
