@@ -79,4 +79,25 @@ The trailing "Resources" is highlighted in yellow. Erase it so that it looks lik
 
 <img width="575" alt="Capture" src="https://user-images.githubusercontent.com/8399235/229338846-87673ab6-f4af-48c0-a14f-7544229c8317.PNG">
 
+# Running The Demos
+
+Now that you have the demo scene data, you can go into the Bin/ directory and run any of the examples. ExampleEnv01 will still be a forest of cubes. ExampleEnv07 is not included with the data at this time since my copy of it was corrupted. I will redownload it and package it later.
+
+Here is an example of running the Bistro example from inside the Bin/ directory:
+
+<img width="1707" alt="Bistro" src="https://user-images.githubusercontent.com/8399235/229339036-2447b6ea-bd5e-44a5-af7d-02df4374ebe8.PNG">
+
+# Example Controls
+
+When running the examples, the controls are as follows:
+
+-> Mouse move to look around
+-> WASD to move forward, left, right, back
+-> Left mouse to fly up, right mouse to fly down
+-> Shift + WASD or Shift + mouse click will cause you to move faster
+-> F toggles camera light
+-> E toggles main environment light
+-> G toggles global illumination
+-> R recompiles all shaders
+
 
