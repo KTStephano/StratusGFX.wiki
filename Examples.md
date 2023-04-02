@@ -89,6 +89,8 @@ Here is an example of running the Bistro example from inside the Bin/ directory:
 
 Each scene can take a little bit to load since it has to read the OBj, FBX or GLTF file and do some preprocessing on it. Usually the first thing to come up is the skybox and the rest of the scene after.
 
+Note: in the above image, the console gives you information such as which files it is trying to load and the current frame rate.
+
 # Example Controls
 
 When running the examples, the controls are as follows:
