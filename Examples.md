@@ -66,3 +66,17 @@ Bathroom: https://sketchfab.com/3d-models/the-bathroom-free-d5e5035dda434b8d9bea
 (for the version in this bundle I made a few changes to the model that were not present in the original)
 
 Interrogation Room: https://sketchfab.com/3d-models/interogation-room-6e9151ec29494469a74081ddc054d569
+
+# Extracting the Demo Data
+
+If you downloaded from the above Google Drive link you will have a Resources.zip folder. Copy this folder and place it at the top level of your clone of StratusGFX, at the same level as Bin/, Examples/, Source/, Tests/.
+
+Extract this folder here. If using a GUI, make sure to remove the trailing "Resources" it may add. Here is an example:
+
+<img width="581" alt="Capture" src="https://user-images.githubusercontent.com/8399235/229338811-333413c9-c46f-43ad-a93c-559767164bd4.PNG">
+
+The trailing "Resources" is highlighted in yellow. Erase it so that it looks like this and then you are safe to extract the contents to the StratusGFX folder:
+
+<img width="575" alt="Capture" src="https://user-images.githubusercontent.com/8399235/229338846-87673ab6-f4af-48c0-a14f-7544229c8317.PNG">
+
+
