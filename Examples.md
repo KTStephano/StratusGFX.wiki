@@ -87,6 +87,8 @@ Here is an example of running the Bistro example from inside the Bin/ directory:
 
 <img width="1707" alt="Bistro" src="https://user-images.githubusercontent.com/8399235/229339036-2447b6ea-bd5e-44a5-af7d-02df4374ebe8.PNG">
 
+Each scene can take a little bit to load since it has to read the OBj, FBX or GLTF file and do some preprocessing on it. Usually the first thing to come up is the skybox and the rest of the scene after.
+
 # Example Controls
 
 When running the examples, the controls are as follows:
