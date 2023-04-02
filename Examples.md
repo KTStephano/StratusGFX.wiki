@@ -96,12 +96,19 @@ Note: in the above image, the console gives you information such as which files 
 When running the examples, the controls are as follows:
 
 -> Mouse move to look around
+
 -> WASD to move forward, left, right, back
+
 -> Left mouse to fly up, right mouse to fly down
+
 -> Shift + WASD or Shift + mouse click will cause you to move faster
+
 -> F toggles camera light
+
 -> E toggles main environment light
+
 -> G toggles global illumination
+
 -> R recompiles all shaders
 
 
