@@ -1,7 +1,3 @@
----
-permalink: /rendering/stratusgfx/architecture
----
-
 This is a high level overview of the architecture of the engine as of version 0.9. The project itself is not finished and is still considered pre-release/beta-release. Expect bugs and instability. I have only been able to test it on one computer's hardware (Ryzen 5 1600, Nvidia GTX 1060).
 
 ## StratusGFX Core Design
