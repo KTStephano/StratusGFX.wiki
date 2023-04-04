@@ -101,7 +101,7 @@ When running the examples, the controls are as follows:
 
 -> Left mouse to fly up, right mouse to fly down
 
--> Shift + WASD or Shift + mouse click will cause you to move faster
+-> Space + WASD or Space + mouse click will cause you to move faster
 
 -> F toggles camera light
 
