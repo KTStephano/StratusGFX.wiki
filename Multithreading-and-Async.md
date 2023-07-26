@@ -1,0 +1,1 @@
+This is documented here: https://ktstephano.github.io/rendering/stratusgfx/threading
