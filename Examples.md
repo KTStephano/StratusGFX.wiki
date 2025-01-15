@@ -71,13 +71,11 @@ Interrogation Room: https://sketchfab.com/3d-models/interogation-room-6e9151ec29
 
 If you downloaded from the above Google Drive link you will have a Resources.zip folder. Copy this folder and place it at the top level of your clone of StratusGFX, at the same level as Bin/, Examples/, Source/, Tests/.
 
-Extract this folder here. If using a GUI, make sure to remove the trailing "Resources" it may add. Here is an example:
+Extract this folder here. When complete you should have a directory structure that looks like StratusGFX/Resources/*.glb. If you end up with a nested Resources (StratusGFX/Resources/Resources/), move it up one to remove the nesting.
 
 <img width="581" alt="Capture" src="https://user-images.githubusercontent.com/8399235/229338811-333413c9-c46f-43ad-a93c-559767164bd4.PNG">
 
-The trailing "Resources" is highlighted in yellow. Erase it so that it looks like this and then you are safe to extract the contents to the StratusGFX folder:
-
-<img width="575" alt="Capture" src="https://user-images.githubusercontent.com/8399235/229338846-87673ab6-f4af-48c0-a14f-7544229c8317.PNG">
+The trailing "Resources" is highlighted in yellow. This is one possible view if using a GUI to extract.
 
 # Running The Demos
 
